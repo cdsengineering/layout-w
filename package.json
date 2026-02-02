@@ -1,0 +1,58 @@
+{
+  "name": "appbuilder-visualizer",
+  "displayName": "AppBuilder Visualizer",
+  "description": "Visualize Progress AppBuilder .w layouts with triggers and procedures.",
+  "version": "0.0.1",
+  "publisher": "local",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onCommand:appbuilderVisualizer.open",
+    "onStartupFinished"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "appbuilderVisualizer.open",
+        "title": "AppBuilder: Visualize .w Layout"
+      }
+    ],
+    "configuration": {
+      "title": "AppBuilder Visualizer",
+      "properties": {
+        "appbuilderVisualizer.dictionary_file": {
+          "type": "string",
+          "default": "~/dictionnary_profil.json",
+          "description": "Path to a JSON dictionary file containing translations by language code."
+        },
+        "appbuilderVisualizer.default_language": {
+          "type": "string",
+          "default": "fr",
+          "description": "Default language code used to resolve translation tokens like \\u00A71234\\u00A7."
+        },
+        "appbuilderVisualizer.fileEncoding": {
+          "type": "string",
+          "default": "iso-8859-1",
+          "description": "Encoding to use when reading .w files (e.g., iso-8859-1, windows-1252)."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "compile": "tsc -p .",
+    "watch": "tsc -watch -p ."
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@types/vscode": "^1.85.0",
+    "typescript": "^5.3.3"
+  },
+  "dependencies": {
+    "iconv-lite": "^0.7.2"
+  }
+}
