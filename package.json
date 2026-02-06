@@ -4,6 +4,15 @@
   "description": "Visualize Progress AppBuilder .w layouts with triggers and procedures.",
   "version": "0.0.1",
   "publisher": "local",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cdsengineering/layout-w.git"
+  },
+  "homepage": "https://github.com/cdsengineering/layout-w",
+  "bugs": {
+    "url": "https://github.com/cdsengineering/layout-w/issues"
+  },
+  "icon": "media/icon.png",
   "engines": {
     "vscode": "^1.85.0"
   },

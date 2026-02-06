@@ -2,6 +2,8 @@
 
 Visualize Progress AppBuilder `.w` layouts as a graphic canvas. Widgets are rendered as colored rectangles positioned using `AT ROW/COL` and sized by `SIZE`. Clicking a widget shows its name, type, and any `ON <event> OF <object>` triggers. The right panel also lists all `PROCEDURE <name>` found in the file.
 
+![AppBuilder Visualizer screenshot](doc/view.png)
+
 ## Features
 
 - Supports any file ending with `.w`
